@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yumzy Food Delivery</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<div id="app"></div>
+<div class="toast" id="toast" role="status"></div>
+<div class="sheet" id="cartSheet"><div class="panel" role="dialog" aria-label="Cart"></div></div>
+<div class="sheet" id="aiSheet"><div class="panel" role="dialog" aria-label="Meta AI assistant">
+  <div class="ph"><span>Meta AI · food assistant</span><button id="aiClose" aria-label="Close">✕</button></div>
+  <div class="pb" id="aiBody"><div class="msgs" id="msgs"></div></div>
+  <form class="ask" id="aiForm"><input id="aiIn" placeholder="Try “veg dinner under ₹300”" aria-label="Ask Meta AI"><button>Send</button></form>
+</div></div>
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
